@@ -2,7 +2,7 @@
 
 **Software and Data Assurance for the Agentic Era**
 
-Hypertrial verifies the software and data that science and engineering depend on. We state what should be true, check it, and report what the evidence supports, contradicts or leaves open.
+Hypertrial checks the software and data behind science and engineering, and shows the evidence. We state what should be true, check it, and report what the evidence supports, contradicts or leaves open.
 
 ## Software Assurance
 
